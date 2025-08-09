@@ -1,0 +1,64 @@
+<html>
+
+<head>
+    <title>Regestration form</title>
+</head>
+
+<body>
+    <h1>Registration Form</h1>
+    <form>
+        <label for="First Name">First Name:</label>
+        <input type="text" id="Name1" required>
+
+        <label for="Last Name"> Last Name:</label>
+        <input type="text" id="Name 2" required><br><br>
+
+        <label for="Phone Number">Phone Number:</label>
+        <input type="number" id="Phone" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" required><br><br>
+
+        <label> <b>Will You be Attending</b></label><br>
+        <input type="radio" id="Yes" name="attendance" value="Yes">
+        <label for="Yes">Yes</label><br>
+        <input type="radio" id="No" name="attendance" value="No">
+        <label for="No">No</label><br>
+        <input type="radio" id="Maybe" name="attendance" value="Maybe">
+        <label for="Maybe">Maybe</label><br><br>
+
+        <label> <b>Gender</b></label><br>
+        <input type="radio" id="Male" name="Gender" value="Male">
+        <label for="Male">Male</label><br>
+        <input type="radio" id="Female" name="Gender" value="Female">
+        <label for="Female">Female</label><br>
+        <input type="radio" id="Other" name="Other" value="Other">
+        <label for="Other">Other</label><br><br>
+
+        
+        <label for="credit-card">Credit Card Number:</label>
+        <input type="text" id="credit-card" name="credit-card"><br><br>
+
+        <label for="expiry">Expiry Date:</label>
+        <input type="month" id="expiry" name="expiry" ><br><br>
+
+        <label for="cvv">CVV:</label>
+        <input type="text" id="cvv" name="cvv"><br><br>
+        
+        <label for="OI">Other Needed Information?:</label><br>
+        <textarea id="comments"></textarea><br><br>
+        
+        <label for="terms"> I agree to the terms and conditions </label>
+        <a href="http://127.0.0.1:3000/TermsAndComditions.html">Terms and Conditions</a><br>
+        <p>By checking this box, you agree to our terms and conditions.</p>
+        <input type="checkbox" id="terms" name="terms" required><br><br>
+
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+
+</html>
